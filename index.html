@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Quiz Application | Decode Labs Internship</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Welcome Screen -->
+    <div id="welcome-screen" class="screen active">
+      <div class="quiz-header">
+        <h1>📝 Interactive Quiz Application</h1>
+        <p>Test your knowledge across different categories</p>
+      </div>
+      
+      <div class="category-section">
+        <h2>Choose a Category</h2>
+        <div class="category-grid">
+          <button class="category-btn" data-category="html">🌐 HTML</button>
+          <button class="category-btn" data-category="css">🎨 CSS</button>
+          <button class="category-btn" data-category="js">📜 JavaScript</button>
+          <button class="category-btn" data-category="python">🐍 Python</button>
+          <button class="category-btn" data-category="git">📚 Git</button>
+        </div>
+      </div>
+      
+      <div class="rules-section">
+        <h3>📋 Quiz Rules</h3>
+        <ul>
+          <li>⏱️ <strong>15 seconds</strong> per question</li>
+          <li>❌ No negative marking</li>
+          <li>📊 Score summary at the end</li>
+          <li>🔄 You can retry or choose different category</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quiz-screen" class="screen">
+      <div class="quiz-header">
+        <div class="category-badge" id="category-badge">HTML</div>
+        <div class="timer-container">
+          <div class="timer-label">⏱️ Time Left</div>
+          <div class="timer-circle" id="timer">15</div>
+        </div>
+      </div>
+
+      <div class="progress-container">
+        <div class="progress-text">
+          <span id="current-question">1</span> / <span id="total-questions">5</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+
+      <div class="question-container">
+        <h2 class="question-text" id="question-text">Loading question...</h2>
+        <div class="options-grid" id="options-container">
+          <!-- Options will be injected here -->
+        </div>
+      </div>
+
+      <div class="quiz-footer">
+        <button class="btn-next" id="next-btn" disabled>Next Question →</button>
+      </div>
+    </div>
+
+    <!-- Result Screen -->
+    <div id="result-screen" class="screen">
+      <div class="result-header">
+        <h1>🎉 Quiz Completed!</h1>
+        <div class="score-circle" id="score-circle">
+          <span class="score-percentage" id="score-percentage">0</span>
+          <span class="score-label">%</span>
+        </div>
+        <p class="score-text" id="score-text">You scored 0 out of 0</p>
+      </div>
+
+      <div class="result-summary">
+        <h3>📊 Answer Breakdown</h3>
+        <div class="summary-grid" id="summary-grid">
+          <!-- Summary will be injected here -->
+        </div>
+      </div>
+
+      <div class="result-actions">
+        <button class="btn-retry" id="retry-btn">🔄 Retry Same Category</button>
+        <button class="btn-new-category" id="new-category-btn">📂 Choose Different Category</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Interactive Quiz Application </p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
